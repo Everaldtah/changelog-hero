@@ -1,0 +1,25 @@
+{
+  "name": "changelog-hero",
+  "version": "1.0.0",
+  "description": "Auto-generate beautiful public changelogs from GitHub commits using AI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["changelog", "github", "ai", "developer-tools", "saas"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.1.2",
+    "axios": "^1.7.7",
+    "uuid": "^10.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
